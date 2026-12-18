@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "tests",
+    "research/v38/*.ts",
+    "research/fidelity/*.ts",
+    "research/fidelity/oss/*.ts",
+    "research/fidelity/repair/*.ts",
+    "research/fidelity/repair/calls/*.ts",
+    "research/fidelity/repair/reconsider/*.ts"
+  ]
+}
